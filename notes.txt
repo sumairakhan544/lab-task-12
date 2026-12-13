@@ -1,0 +1,2 @@
+Git is a distributed version control system.
+Git lets many developers work on the same project safely.
